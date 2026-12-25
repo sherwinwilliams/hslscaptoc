@@ -1,0 +1,682 @@
+ 
+ 
+NOTES ĐỀ NỘI TRÚ HÓA SINH - ĐẠI HỌC Y KHOA PHẠM NGỌC THẠCH 
+NGÀY THI: 21/08/2024 
+NGUỒN: PUARY NGUYỄN – Y2018B 
+ 
+1.  Chất ức chế dẫn truyền thần kinh có nguồn gốc từ acid glutamic:  
+A@ Glutathion 
+B@ γ-aminobutyric acid 
+C@ L-Dopa 
+D@ Histamine 
+ 
+2.  Bệnh nhân bị bệnh phenylketone niệu (PKU) do đột biến gen gây thiếu men Phenylalanin hydroxylase. Bệnh nhân 
+trở nên thiếu acid amin nào sau đây? 
+A@ PhenylAlanin 
+B@ Tyrosine 
+ 
+3.  Mỗi một chất sinh học đều được tổng hợp từ một loại tiền chất acid amin khác nhau, cặp tiền chất-chất nào sau đây là 
+đúng? 
+A@ Alanin - Adenosine 
+B@ Leucine - Leukotrien 
+C@ Serine - Serotonin 
+D@ Tyrosine – Adrenaline 
+ 
+4.  Điều hòa hoạt động enzym và điều hòa biểu hiện gen khác nhau điểm nào sau đây? 
+A@ Tốc độ và thời điểm 
+B@ Chất ức chế, chất kích thích 
+C@ Thay đổi bởi yếu tố vật lý, hóa học, sinh học 
+D@ Không ý nào đúng 
+ 
+5.  Trước khi vào chu trình acid citric, Pyruvate sẽ chuyển thành chất nào sau đây? 
+A@ Oxaloacetate 
+B@ Acetyl-CoA 
+C@ Alpha ketoglutarate 
+ 
+6.  Các bước điều hòa trong chu trình acid citric? 
+A@ Giai đoạn chuyển Pyruvate thành Acetyl-CoA 
+B@ 3 giai đoạn không thuận nghịch 
+C@ 3 giai đoạn thuận nghịch 
+D@ Giai đoạn chuyển Pyruvate thành Acetyl-CoA và 3 giai đoạn không thuận nghịch 
+ 
+7.  Hoạt tính của enzym bị ảnh hưởng bởi các yếu tố nào sau đây? 
+A@ pH và nhiệt độ đều không nhạy 
+B@ pH nhiệt độ đều nhạy 
+C@ Nhạy với pH không nhạy với nhiệt độ 
+
+ 
+ 
+D@ Nhạy với nhiệt độ không nhạy với pH 
+ 
+8.  Enzyme khác công thức tổng quát nhưng gắn cùng cơ chất, xúc tác cho cùng phản ứng gọi là: 
+A@ Isoenzym 
+B@ Đồng phân dị lập thể 
+C@ Đồng phân tam lập thể 
+ 
+9.  Trong chuỗi hô hấp tế bào, chất nào có thế năng oxy hóa khử cao nhất? 
+A@ FAD 
+B@ FMN 
+C@ Oxy 
+D@ Oxaloacetate 
+ 
+10.  Chất nào sau đây có khoảng tham chiếu là bình thường? 
+A@ HBsAg 
+B@ Anti-HBs 
+C@ Nồng độ Vancomycin 
+D@ Hs troponin I 
+ 
+11.  Phát biểu về phương pháp sinh học phân tử trong Y học là gì? 
+A@ Xét nghiệm tổng quát nhất cho phép mô tả tổng quan sức khỏe bệnh nhân 
+B@ Cung cấp thông tin của bệnh nhân ở cấp độ DNA và RNA 
+C@ Chỉ có thể ứng dụng ở vài loại bệnh lý có đột biến 
+D@ Không cho phép cùng lúc các thông tin thuộc nhiều lộ trình tín hiệu khác nhau 
+ 
+12.  Ai là đối tượng được tư vấn di truyền? 
+A@ Bố mẹ của trẻ mắc khuyết tật di truyền hoặc nghi ngờ là do di truyền 
+B@ Nam nữ khỏe mạnh trước khi kết hôn 
+C@ Mọi người trưởng thành 
+D@ Thai nhi có anh, chị cùng phả hệ mắc khuyết tật di truyền hoặc nghi ngờ là do di truyền 
+ 
+13.  Tư vấn di truyền đối với một ca bệnh di truyền nhằm mục đích nào? 
+A@ Củng cố chẩn đoán với rối loạn đang quan tâm 
+B@ Liệu pháp điều trị cho cá thể đang mắc bệnh 
+C@ Khả năng truyền cho thế hệ con cháu và hệ quả 
+D@ Tiên lượng sự biểu hiện bệnh trong gia đình có mang bệnh di truyền 
+ 
+14.  Chỉ dấu sinh học ung thư nào giúp tiên lượng khả năng xuất hiện khối u trong tương lai? 
+A@ Đột biến gen EGFR 
+B@ CA125 
+C@ Đột biến gen BCR1/BCR2 
+D@ Gamma globulin đơn dòng 
+ 
+15.  UPCR là gì? 
+A@ Nồng độ protein trên creatinin trong nước tiểu 24 giờ 
+B@ Nồng độ protein trên creatinin trong nước tiểu ngẫu nhiên 
+
+ 
+ 
+C@ Nồng độ protein trên creatinin trong máu 
+D@ Tất cả đều sai 
+ 
+16.  Xét nghiệm nhanh tìm kháng nguyên virus SARS-CoV-2 có hiện tượng nào diễn ra? 
+A@ Đoạn mồi bắt cặp vào bộ gen virus 
+B@ Phản ứng kéo dài chuỗi diễn ra ngay cả ở nhiệt độ phòng 
+C@ Không có sự bắt cặp sai của kháng thể do kit sử dụng 
+D@ Có sự bắt cặp đặc hiệu giữa kháng nguyên-kháng thể 
+ 
+17.  Để chẩn đoán sự mất đoạn nhiễm sắc thể các vùng AZF trên nhiễm sắc thể Y ở người nam bị vô sinh do vô tinh, 
+phương pháp được khuyến cáo là gì? 
+A@ PCR cổ điển 
+B@ PCR tổ 
+C@ PCR-RFLP 
+D@ PCR đa mồi 
+ 
+18.  Single Nucleotide Polymorphism (SNP) là gì? 
+A@ Là sự khác nhau về loại nucleotide tại những vị trí cụ thể trên bộ gen giữa các cá thể 
+B@ Là khái niệm chỉ sự phân bố khác nhau của các nucleotide quan trọng trong bộ gen giữa các cá thể 
+C@ Là biến đổi di truyền chỉ liên quan đến 01 nucleotide 
+D@ Là cách khác để gọi đột biến điểm ở cá thể đang quan sát 
+ 
+19.  Một cases cắt u tuyến tiền liệt, cắt xong đo thấy PSA vẫn cao, lí giải là do? 
+A@ Thời điểm xét nghiệm không phù hợp 
+ 
+20.  Gene là gì? 
+A@ Một đoạn DNA bất kỳ 
+B@ Một đoạn axit nucleic bất kỳ 
+C@ Một đoạn DNA có mang thông tin tạo protein 
+D@ Một đoạn RNA có mang thông tin tạo protein 
+ 
+21.  Cấu trúc của acid nucleic gồm? 
+A@ Đường pentose 
+B@ Hợp chất dị vòng thơm 
+C@ Amin 
+D@ Histon 
+ 
+22.  Việc lựa chọn kỹ thuật tối ưu để phát hiện đích phân tử quan tâm dựa trên yếu tố chủ đạo nào? 
+A@ Cơ sở sinh lý bệnh 
+B@ Đặc điểm di truyền học của đích phân tử quan tâm 
+C@ Cơ sở vật chất, trang thiết bị của đơn vị 
+D@ Trình độ kỹ thuật viên thực hiện xét nghiệm 
+ 
+23.  Trong quá trình truy nhận huyết thống, DNA tự do của thai nhi lưu hành trong máu của mẹ được cân nhắc sử dụng vì 
+ưu điểm gì? 
+A@ Thông tin di truyền thừa hưởng từ bố được thể hiện rõ 
+
+ 
+ 
+B@ Luôn kết luận ngay được ai là bố sinh học nếu thai nhi là con gái 
+C@ Có thể thực hiện khi tuổi thai nhỏ hơn so với phương pháp chọc ối 
+D@ Tất cả đều đúng 
+ 
+24.  Protein nhiệt tan là gì? 
+A@ Protein tan ra khi đun sôi và để nguội 
+ 
+25.  Một đột biến xảy ra và thêm vào một cặp nucleotide vào chuỗi DNA. Hiện tượng nào có khả năng xảy ra cao nhất 
+với protein được mã hóa? 
+A@ Không có protein được mã hóa, vì mã di truyền không mang tính thoái hóa 
+B@ Không có protein được mã hóa, vì mã di truyền không mang tính phổ biến 
+C@ Có protein với hai đơn vị amino acid tại điểm thêm vào thay đổi 
+D@ Có protein với hầu hết amino acid từ điểm thêm vào thay đổi 
+ 
+26.  Khi ly giải một mảnh nhu mô phổi, mRNA của gen KRAS được phân tích trình tự. Dựa trên kết quả phân tích, chúng 
+ta có thể có thông tin về điều gì? 
+A@ Lượng protein có thể được tổng hợp 
+B@ Trình tự các exon trên phân tử mRNA 
+C@ Số loại mRNA nguyên thủy của gen KRAS 
+D@ Tất cả đều đúng 
+ 
+27.  Xét nghiệm HBV DNA trong huyết thanh của bệnh nhân viêm gan siêu vi B cho kết quả âm tính sau khi kết thúc quá 
+trình điều trị đặc hiệu nghĩa là gì? 
+A@ Siêu vi viêm gan B hoàn toàn biến mất 
+B@ Đây là kết quả bình thường nếu xét nghiệm dùng phương pháp PCR 
+C@ Luôn thể hiện diễn biến mạn tính của tình trạng bệnh 
+D@ Xét nghiệm không còn đánh giá được sự hiện diện virus trong máu 
+ 
+28.  Đâu là khó khăn trong việc diễn giải kết quả định lượng chỉ dấu sinh học ung thư? 
+A@ Khoảng tham chiếu có vùng trùng lắp giữa khối u lành và u ác 
+B@ Thời gian bán hủy trong máu của chỉ dấu ung thư thay đổi theo từng người bệnh 
+C@ Xét nghiệm có nhiều loại đơn vị nồng độ khác nhau 
+D@ Kết quả sẽ khác nhau tùy thời điểm lấy máu trong ngày 
+ 
+29.  Quá trình tạo phân tử RNA trưởng thành có thể mô tả như thế nào? 
+A@ Không tiên đoán trước được 
+B@ Giống nhau ở mọi loại tế bào người 
+C@ Là nguyên nhân tạo đột biến lặp đoạn 
+D@ Luôn có sự tạo thành cấu trúc ribosome hoàn chỉnh 
+ 
+30.  Đặc điểm của DNA tự do của thai nhi lưu hành trong máu mẹ? 
+A@ Phân mảnh ngắn < 200 nucleotide 
+B@ Có thể phân biệt tốt với DNA của mẹ 
+C@ Chỉ có giá trị chẩn đoán khi so sánh với DNA của bố 
+D@ Hằng định và có lượng ít 
+ 
+
+ 
+ 
+31.  HBV DNA trong huyết thanh là thông số thể hiện điều gì? 
+A@ Độ nặng của tình trạng viêm 
+B@ Sự tăng sinh của virus 
+C@ Sự toàn vẹn của chức năng gan 
+D@ Đáp ứng của cơ thể sau khi chích ngừa 
+ 
+32.  Colistin là kháng sinh tác động lên vi khuẩn gram âm, đặc biệt là Pseudomonas aeruginosa, nồng độ tăng cao và kéo 
+dài trong máu. Định lượng Colistin trong máu? 
+A@ Không phụ thuộc vào độ thanh thải của thận 
+B@ Có khoảng điều trị rộng 
+C@ Phụ thuộc vào thời điểm lấy mẫu 
+ 
+33.  Ciprofloxacin là kháng sinh thuộc họ Quinolones, cơ chế tác động là? 
+A@ Ức chế sự tháo xoắn của DNA 
+B@ Ức chứ tổng hợp màng tế bào vi khuẩn 
+C@ Ức chế tổng hợp màng tế bào vi khuẩn (2 đáp án giống nhau) 
+D@ Ức chế enzyme chuyển hóa Protid vi khuẩn 
+ 
+34.  Ở sinh vật nhân thực, intron là những đoạn DNA không mã hóa cho protein. Vai trò của intron ở sinh vật nhân thực là 
+gì ? 
+A@ Intron trực tiếp điều hòa biểu hiện gene, việc lựa chọn thay thế intron (alternative splicing) giúp tạo ra đa 
+dạng protein 
+B@ Intron tham gia điều hòa biểu hiện gene, việc lựa chọn thay thế intron (alternative splicing) giúp tạo ra đa 
+dạng protein 
+C@ Intron trực tiếp điều hòa biểu hiện gene, việc lựa chọn thay thế intron (alternative splicing) giúp tạo ra số 
+lượng nhiều một loại protein 
+D@ Intron tham gia điều hòa biểu hiện gene, việc lựa chọn thay thế intron (alternative splicing) giúp tạo ra số 
+lượng nhiều một loại protein 
+ 
+35.  Vancomycin được yêu cầu là nồng độ đáy phải đạt mục tiêu điều trị. Yêu cầu “xét nghiệm định lượng nồng độ 
+Vancomycin trong máu” thuộc giai đoạn nào? 
+A@ Trong xét nghiệm 
+B@ Trước xét nghiệm 
+C@ Sau xét nghiệm 
+D@ Ngoài xét nghiệm 
+ 
+36.  Vancomycin là kháng sinh tác động lên vi khuẩn gram dương, đặc biệt là tụ cầu vàng kháng Methicillin (MRSA). 
+Theo dõi nồng độ Vancomycin trong máu để làm gì? 
+A@ Theo dõi đáp ứng trị liệu ứng với biểu hiện lâm sàng 
+B@ Chẩn đoán xác định 
+C@ Tiên lượng bệnh 
+ 
+37.  Huyết tương được lấy sau ăn 1-2 giờ đặc và có màu trắng đục như sữa là do nồng độ cao của lipoprotein nào? 
+A@ Chylomicron 
+B@ VLDL 
+C@ LDL 
+
+ 
+ 
+D@ HDL 
+ 
+38.  Theo dõi biến chứng thận của bệnh đái tháo đường bằng các xét nghiệm nào? 
+A@ Định lượng glucose niệu 
+B@ Định lượng insulin máu 
+C@ Định lượng peptid C máu 
+D@ Định lượng microalbumin niệu 
+ 
+39.  Hiện tượng tăng nồng độ ceton máu ở bệnh nhân đái tháo đường là do nguyên nhân nào? 
+A@ Tăng tổng hợp thể ceton từ glucose 
+B@ Nồng độ insulin giảm kích thích các mô tổng hợp thể ceton 
+C@ Tăng phân giải mỡ tạo thể ceton 
+D@ Lượng glycogen tăng lên kích thích gan tạo thể ceton 
+ 
+40.  Một người phụ nữ 45 tuổi mắc bệnh suy thận mạn giai đoạn cuối, bỏ lỡ mất lần lọc thận gần đây nhất. Hiện tại người 
+này cảm thấy rất mệt. Tình trạng nào sau đây có khả năng xảy ra cao nhất: 
+A@ Toan chuyển hóa 
+B@ Kiềm chuyển hóa 
+C@ Toan hô hấp 
+D@ Kiềm hô hấp 
+ 
+41.  Thông số nào được đo trực tiếp bằng thiết bị phân tích khí máu? 
+A@ PaCO2  
+B@ HCO3- 
+C@ FIO2 
+D@ P(A-a)O2 
+ 
+42.  Ngoài tình trạng nhiễm khuẩn nặng, nồng độ Procalcitonin/máu có thể tăng rất cao trong trường hợp nào? 
+A@ Ung thư tuyến giáp thể tủy 
+B@ Lao phổi 
+C@ Sốt rét 
+D@ Viêm do thải ghép 
+ 
+43.  Kết quả xét nghiệm nước tiểu: protein niệu (+++), hồng cầu (+), lipid (+), hồng cầu biến dạng. Nghĩ nhiều đến bệnh 
+lý gì? 
+A@ Viêm vi cầu thận cấp 
+B@ Hội chứng thận hư 
+C@ Nhiễm trùng tiểu 
+D@ Viêm đài bể thận 
+ 
+44.  Một bệnh nhân có chỉ số BMI là 33, chu vi vòng eo là 119 cm. Chế độ ăn kiêng nào là phù hợp? 
+A@ Giảm nạp tổng năng lượng vì tất cả mọi chất sinh năng lượng đều được chuyển thành triacylglycerol tích trữ 
+ở mô mỡ 
+B@ Giữ nguyên mức tổng năng lượng nhưng thay thành phần đạm bằng chất béo 
+C@ Chế độ ăn toàn chất béo, vì chỉ acid béo được gan tổng hợp mới được trữ dưới dạng triacylglycerol ở mô mỡ 
+D@ Giữ nguyên mức tổng năng lượng nhưng thay thành phần carbohydrat bằng chất béo 
+
+ 
+ 
+ 
+45.  Bệnh đái tháo đường là một nguyên nhân gây nhiễm acid máu thường gặp vì lý do nào? 
+A@ Do thiếu insulin gây tăng tạo các acid trong tế bào 
+B@ Do việc các tế bào sử dụng thể keton như nguồn năng lượng thay thế glucose 
+C@ Do nồng độ glucose trong máu tăng cao gây chuyển hóa yếm khí tạo acid lactic 
+D@ Do biến chứng tại thận gây giảm tái hấp thu HCO3- 
+ 
+46.  Khảo sát thấy gen HER2/neu trong ung thư vú đang biểu hiện quá mức, thông tin này có ý nghĩa gì cho điều trị? 
+A@ Thụ thể Her2/neu bị khuếch đại 
+B@ Thông tin để tiến hành liệu pháp điều trị miễn dịch 
+ 
+47.  Phương pháp nào có thể định lượng được tải lượng HCV? 
+A@ PCR định lượng 
+ 
+48.  Yếu tố nào làm tăng tốc độ phản ứng enzyme xúc tác? 
+A@ Thêm nồng độ cơ chất 
+B@ Tăng cao nhiệt độ 
+C@ Thêm alcol, kim loại nặng 
+D@ Thay đổi pH phù hợp 
+ 
+49.  Trụ niệu tạo ra ở đâu? 
+A@ Ống gần, quai Henle 
+B@ Ống xa, ống góp 
+C@ Khoang bao Bowman 
+D@ Đài bể thận 
+ 
+50.  Yếu tố thuận lợi tạo trụ niệu: 
+A@ Thể tích nước tiểu lớn 
+B@ Sự hiện diện nhiều của chất hữu cơ hữu hình 
+C@ Thay đổi pH trung tính 
+D@ Nhiều muối 
+  
+51.  Tại sao tế bào dùng ATP như nguồn năng lượng? 
+A@ Liên kết phostphat kém bền 
+B@ Liên kết phostphat vững chắc 
+C@ Nhóm phosphat bền 
+D@ Nhiều nhóm CH 
+ 
+52.  Chất nào có vai trò truyền điện tử trong chu trình Kreb? 
+A@ Oxaloactetat 
+B@ FAD, NAD+ 
+C@ Ubiquinone 
+D@ FMN 
+ 
+53.  Trong chẩn đoán trước sinh, nguồn bệnh phẩm có thể là gì? 
+A@ Hồng cầu mẹ 
+
+ 
+ 
+B@ Bạch cầu mẹ 
+C@ Máu của con 
+D@ Tế bào phôi 
+ 
+54.  Cơ chế phân tử bệnh X liên quan đến tình trạng đột biến trải dài trên 4/28 exon của gen Y , với kiểu đột biến đa dạng 
+(mất đoạn, chèn đoạn, đột biến điểm, các đột biến kết hợp…). Kỹ thuật tối ưu để phát hiện tất cả đột biến gây bệnh X 
+là gì? 
+A@ Multiplex PCR 
+B@ FISH 
+C@ Realtime PCR 
+D@ Giải trình tự gen 
+ 
+55.  Đột biến kháng thuốc EGFR-TKI trên EGFR thường gặp là gì? 
+A@ T790M 
+B@ L858R 
+C@ Mất đoạn trên exon 19 
+D@ Tất cả đều đúng 
+ 
+56.  Thiếu hụt hoặc đề kháng insulin ở bệnh nhân đái tháo đường gây nên hậu quả chuyển hóa nào? 
+A@ Tăng đường phân HDP 
+B@ Tăng tổng hợp glycogen 
+C@ Giảm phân giải protein 
+D@ Tăng nồng độ triacylglycerol/máu 
+ 
+57.  Kết quả xét nghiệm máu sáng sớm, có nhịn đói của một bệnh nhân đái tháo đường như sau: Glucose máu 6,72 
+mmol/L (3,9-6,1); HbA1c 11,2% (4,1-6,4). Kết quả này có hợp lý không? Vì sao? 
+A@ Hợp lý, vì nồng độ glucose máu đói chỉ có ý nghĩa vào thời điểm lấy xét nghiệm 
+B@ Hợp lý, vì nồng độ glucose máu đói và %HbA1c luôn tỷ lệ nghịch 
+C@ Không hợp lý, vì %HbA1c không cần xét nghiệm lúc đói 
+D@ Không hợp lý, vì nồng độ glucose máu đói và %HbA1c luôn tỷ lệ thuận 
+ 
+58.  Nồng độ glucose trong mẫu máu toàn phần nếu để lâu trên 1 giờ không phân tích có thể thay đổi theo hướng nào? 
+A@ Giảm theo thời gian 
+B@ Tăng theo thời gian 
+C@ Không thay đổi 
+D@ Giảm trong 2 giờ đầu 
+ 
+59.  Chọn câu đúng về hoạt động đảm bảo chất lượng? 
+A@ Là tên gọi khác của quản lý chất lượng 
+B@ Đưa ra các biện pháp xử lý, khắc phục sai sót 
+C@ Giúp dự phòng và hạn chế các sai sót 
+D@ Phát hiện sai số và nguyên nhân gây sai số 
+ 
+60.  Phát biểu nào sau đây đúng về microalbumin niệu? 
+A@ Là thông số chẩn đoán ĐTĐ giai đoạn sớm 
+B@ Là những phân tử albumin có kích thước nhỏ có trong nước tiểu 
+
+ 
+ 
+C@ Là dấu ấn sớm của tổn thương màng lọc cầu thận 
+D@ Tất cả đều đúng 
+ 
+61.  Xét nghiệm máu: Glucose tăng nhiều, triglyceride tăng nhiều, cholesterol tăng nhiều, nghĩ nhiều đến khả năng của 
+tình trạng nào: 
+A@ Đái tháo đường type 1 
+B@ Bệnh xơ hóa nang 
+C@ Đái tháo đường type 2 
+D@ Toan do nhiễm ceton acid 
+ 
+62.  Bệnh nhân nam 68 tuổi, tiền căn đái tháo đường típ 2, đang điều trị ổn, đi khám sức khỏe và làm các xét nghiệm theo 
+dõi đầy đủ. Hiện tại bệnh nhân nhập viện vì phù và thiểu niệu. Khám lâm sàng có nhiều dấu hiệu gợi ý suy thận. Xét 
+nghiệm hiện tại ghi nhận có tăng creatinine máu,nồng độ creatinine huyết thanh là 52 umol/L. Cần làm gì tiếp theo ở 
+bệnh nhân này? 
+A@ Xem xét creatinine nền để chẩn đoán phân biệt bệnh thận mạn với suy thận cấp 
+B@ Sinh thiết thận để có tiêu chuẩn vàng trong chẩn đoán phân biệt giữa bệnh thận mạn và suy thận cấp 
+C@ Xử trí như một trường hợp suy thận cấp để chức năng thận hồi phục tốt 
+D@ Tất cả đều đúng 
+ 
+ 
+ 
+63.  Với các vấn đề sức khỏe như vậy, bác sĩ cần cho các xét nghiệm gì tại phòng cấp cứu? Chọn 1 trong các tổ hợp sau: 
+ 
+A@ 1, 5, 9, 10, 11, 12 
+B@ 2, 3, 4, 7, 11, 12 
+C@ 2, 3, 7, 8, 11, 12 
+D@ 1, 2, 4, 6, 9, 11, 12 
+ 
+64.  Kết quả cận lâm sàng như sau: 
+
+
+ 
+ 
+ 
+A@ 2, 3, 4, 6 
+B@ 1, 3, 5, 7 
+C@ 1, 3, 4, 6 
+D@ 2, 3, 5, 7 
+ 
+65.  Tại sao “Chưa thể kết luận được có tình trạng nhồi máu cơ tim hay không” ở bệnh nhân này? 
+A@ Tiền căn đã có nhồi máu não nên nguy cơ nhồi máu cơ tim cao. 
+B@ Cùng đang bị nhồi máu cơ tim, bệnh nhân đái tháo đường có cTnT-hs thấp hơn người không đái tháo đường. 
+C@ Bệnh nhân có suy thận mạn có sự tăng thanh thải cardiac troponin 
+D@ Kết quả cardiac troponin và điện tâm đồ chưa đủ để xác lập chẩn đoán, nhưng triệu chứng lâm sàng điển hình 
+ 
+66.  Cần thêm dữ kiện gì để kết luận tình trạng của người bệnh này? 
+A@ Nồng độ cTnT-hs sau 1 giờ và/hoặc 3 giờ 
+B@ %HbA1c 
+C@ Kết quả siêu âm tim 
+D@ CRP 
+ 
+67.  Mục tiêu điều chỉnh rối loạn lipid máu (LDL) ở bệnh nhân này ? 
+A@ <70 mg/dl 
+B@ <100mg/dl 
+C@ <130mg/dl 
+D@ <160mg/dl 
+ 
+68.  Câu nào là ứng dụng của xét nghiệm chỉ dấu sinh học ung thư? 
+
+
+ 
+ 
+A@ Tiên lượng khả năng xuất hiện khối u trong tương lai 
+B@ Theo dõi sự tăng số lượng và độ hoạt động của các tế bào kháng ung thư 
+C@ Xác định bệnh ung thư 
+D@ Đánh giá giai đoạn của bệnh 
+ 
+ Sử dụng các dữ kiện sau đây để trả lời các câu hỏi 
+ 
+Một bệnh nhân nữ, 66 tuổi, nghề nghiệp nội trợ, ho khan 2 tháng nay. Đã tự mua thuốc uống điều trị triệu chứng 
+nhưng không bớt. Hôm nay đi khám bệnh vì triệu chứng ho kéo dài không kiểm soát được. Tại cơ sở khám bệnh, kết 
+quả của chụp X-quang phổi thẳng là có tổn thương ở phổi trái, kích thước 2cmx3cm, nghi ngờ là khối u phổi trái. 
+Bệnh nhân được chẩn đoán xác định ung thư phổi không tế bào nhỏ có di căn màng phổi trái, loại mô học là ung thư 
+biểu mô tuyến. Bệnh nhân được chỉ định xét nghiệm tìm đột biến trên gen EGFR từ mẫu máu ngoại biên nhằm hỗ trợ 
+việc ra quyết định điều trị. 
+69.  Nhận định nào sau đây đúng? 
+A@ Nên lập lại xét nghiệm nhiều lần trong quá trình điều trị để khẳng định tính chính xác của kết quả xét nghiệm 
+B@ Xét nghiệm được thực hiện trên mẫu máu có độ nhạy cao.  
+C@ Kết quả xét nghiệm là đột biến L858R rất thường gặp ở nhóm bệnh nhân có đặc điểm lâm sàng như bệnh 
+nhân này 
+D@ Xét nghiệm được chỉ định chỉ cần thiết khi sử dụng biện pháp hóa xạ trị kết hợp 
+ 
+70.  Một bệnh nhân nữ, 66 tuổi, nghề nghiệp nội trợ, ho khan 2 tháng nay. Đã tự mua thuốc uống điều trị triệu chứng 
+nhưng không bớt. Hôm nay đi khám bệnh vì triệu chứng ho kéo dài không kiểm soát được. Tại cơ sở khám bệnh, kết 
+quả của chụp X-quang phổi thẳng là có tổn thương ở phổi trái, kích thước 2cmx3cm, nghi ngờ là khối u phổi trái. 
+Giả sử bệnh nhân yếu và từ chối sinh thiết phổi. Để khẳng định bệnh lý ác tính ở phổi, nhận định nào đúng về xét 
+nghiệm tìm đột biến gen EGFR? 
+A@ Tình trạng ác tính chỉ có thể kết luận nếu kết quả của xét nghiệm là đột biến T790M. 
+B@ Không thể kết luận được gì khi xét nghiệm không được thực hiện trên mẫu mô sinh thiết. 
+C@ Xét nghiệm tìm đột biến trên gen EGFR có thể được chỉ định để khẳng định tình trạng ác tính. 
+D@ Tất cả đều sai. 
+ 
+71.  Một bệnh nhân ung thư phổi, trước phẫu thuật có tăng CEA gấp 10 lần khoảng tham chiếu. Ngay sau khi phẫu thuật 
+cắt thùy gan, người bệnh được cho định lượng CEA đánh giá kết quả phẫu thuật. Kết quả định lượng CEA này gần 
+như không thay đổi với trước phẫu thuật. Chọn lý giải phù hợp nhất: 
+A@ Điều dưỡng lấy mẫu sai 
+B@ Thời điểm lấy mẫu không phù hợp 
+C@ Phòng xét nghiệm đã phân tích sai 
+D@ Kết quả phẫu thuật đã thất bại 
+ 
+72.  Ý nghĩa của CEA trong trường hợp sau: 
+A@ Giúp xác định chẩn đoán ung thư phổi 
+B@ Giúp xác lập cột mốc để theo dõi bệnh 
+C@ Giúp xác định giai đoạn tiến xa của bệnh 
+D@ Giúp xác định loại ung thư biểu mô tuyến ở phổi 
+ 
+73.  Kết quả định lượng K+ bị sai lệch bởi tình trạng tán huyết, đây là sai số của giai đoạn nào? 
+A@ Giai đoạn sau xét nghiệm 
+
+ 
+ 
+B@ Giai đoạn trước xét nghiệm 
+C@ Giai đoạn thực hiện nội kiểm tra 
+D@ Giai đoạn xét nghiệm 
+ 
+74.  Bệnh nhân nam, 55 tuổi, người Việt Nam, nồng độ creatinine huyết thanh là 52 umol/L. Trị số độ lọc cầu thận ước 
+tính (eGFR) của người này theo công thức CKD-EPI là bao nhiêu?  
+A@ 11,4 mL/phút/1,73m2 
+B@ 52 mL/phút/1,73m2 
+C@ 114 mL/phút/1,73m2 
+D@ 152 mL/phút/1,73m2 
+ 
+75.  Một nồng độ hormon có trung bình 120mg/dl, độ lệch chuẩn là 6,2, hệ số biến thiên CV là bao nhiêu? 
+A@ 8,1 
+B@ 5,2 
+C@ 4,2 
+D@ 11,9 
+ 
+76.  Xét nghiệm song hành trong SHPT có ý nghĩa gì? 
+A@ Tăng độ nhạy 
+B@ Định hướng điều trị  
+C@ Chẩn đoán xác định 
+D@ Có giá trị xuyên suốt quá trình bệnh 
+ 
+77.  Bệnh nhân nữ 20 tuổi, nghi ngờ hội chứng thận hư, làm xét nghiệm gì để chẩn đoán xác định? 
+A@ Định lượng protein niệu 24h 
+B@ Định lượng protein nước tiểu ngẫu nhiên 
+C@ UACR 
+ 
+78.  Bệnh nhân nữ 20 tuổi, nghi ngờ hội chứng thận hư, bệnh nhân đi tiểu được 1800ml/24h nước tiểu, protein 24h là 
+3,5g/24h. Tính 
+A@ 6,3 mg/g 
+ 
+79.  Bệnh nhân nữ 20 tuổi, nghi ngờ hội chứng thận hư, bệnh nhân được dùng xét nghiệm gì để theo dõi điều trị? 
+A@ Protein niệu nước tiểu 24h  
+B@ Protein niệu nước tiểu ngẫu nhiên 
+C@ Glucose niệu  
+D@ Tổng phân tích nước tiểu 
+ 
+80.  Cách lấy nước tiểu ở xét nghiệm trên? 
+A@ Tiểu hết vào ban đêm, sáng hôm sau tiểu vào bình chứa 
+B@ Lấy ngẫu nhiên bất kỳ thời điểm nào trong ngày 
+C@ Lấy nước tiểu đêm hôm qua 
+ 
+81.  Xem đặc điểm của trụ niệu bằng phương pháp nào? 
+A@ Soi dưới kính hiển vi 
+B@ Quay ly tâm 
+
+ 
+ 
+C@ Hóa mô miễn dịch 
+ 
+82.  Tại sao albumin được chọn là chỉ dấu cho chức năng tổng hợp của gan? 
+A@ Tính đặc hiệu 
+B@ Cửa sổ chấn đoán đủ dài 
+C@ Kỹ thuật phân tích đơn giản 
+D@ Chi phí hợp lý 
+ 
+83.  Điều gì cần chú ý khi sử dụng kết quả xét nghiệm gen ở một bệnh di truyền đa gen? 
+A@ Việc xác định được một biến đổi gen trên người bệnh sẽ làm thay đổi phương thức điều trị cho người đó 
+B@ Biến đổi gen được tìm thấy chưa chắc là nguyên nhân chính gây ra kiểu hình bệnh lý 
+C@ Người con sẽ mắc bệnh nếu được di truyền cùng một biến đổi gen với người cha hoặc mẹ ruột mắc bệnh 
+D@ Kiểu biến đổi gen không liên quan đến độ nặng của kiểu hình bệnh 
+ 
+84.  Chất để thăm dò và chẩn đoán bệnh não gan?  
+A@ NH3 
+B@ Albumin  
+C@ AST, ALT 
+D@ Bilirubin 
+ 
+85.  Cơ thể xảy ra hiện tượng gì khi thiếu glucose? 
+A@ Cơ thể huy động lipid tạo năng lượng thay thế 
+B@ Lấy các chất ngoại sinh để sinh năng lượng  
+C@ Cơ thể không có thay đổi gì 
+D@ Sử dụng đạm làm nguồn năng lượng thay thế 
+ 
+86.  Tác dụng của Creatine Phosphat? 
+A@ Dự trữ năng lượng 
+B@ Xúc tác 
+ 
+87.  Kỹ thuật nào có thể dùng để theo dõi điều trị HIV? 
+A@ PCR 
+B@ qPCR 
+C@ Miễn dịch 
+D@ Giải trình tự DNA thế hệ mới NGS 
+ 
+88.  Để chẩn đoán nhồi máu cơ tim ở những bệnh nhân có triệu chứng đau ngực kèm suy tim, suy thận, thái độ tiếp cận 
+nào là hợp lý nhất? 
+A@ Căn cứ vào biến đổi động học của troponin tim siêu nhạy để xác lập chẩn đoán, dù phải kéo dài thời gian chờ 
+xét nghiệm 
+B@ Căn cứ vào ngưỡng bách phân vị thứ 99 của troponin tim siêu nhạy để xác lập chẩn đoán 
+C@ Dựa trên biểu hiện ECG, xử lý thật nhanh, vì dễ diễn tiến nặng gây tử vong 
+D@ Xử trí nhóm nguy cơ cao khi phân tầng nguy cơ bằng các thang điểm hữu ích 
+ 
+89.  Phác đồ nhận vào hoặc loại trừ (rule in/rule out) 0h/1h sử dụng nồng độ troponin tim siêu nhạy được áp dụng cho 
+tình trạng nào? 
+
+ 
+ 
+A@ Nhồi máu cơ tim ST chênh lên 
+B@ Cơn đau thắt ngực ổn định 
+C@ Cơn đau thắt ngực không ổn định 
+D@ Nhồi máu cơ tim không có ST chênh lên 
+ 
+90.  Bệnh nhân nam 65 tuổi, đến khám sức khỏe định kỳ được thực hiện xét nghiệm tầm soát đái tháo đường cho kết quả 
+HbA1c 6,9% (khoảng tham chiếu 4,1- 6,4%) và đường huyết ngẫu nhiên 125 mg/dL. Hành động nào được thực hiện 
+tiếp theo? 
+A@ Chẩn đoán đái tháo đường týp 2. 
+B@ Thực hiện lại đường huyết bất kỳ vào ngày mai. 
+C@ Thực hiện lại đường huyết nhịn ăn vào ngày mai. 
+D@ Thực hiện nghiệm pháp dung nạp glucose 
+ 
+91.  Một bệnh nhân nữ được chẩn đoán hội chứng thận hư được chỉ định làm trụ niệu, kết quả nào sau đây là phù hợp ? 
+A@ Bạch cầu ++, hồng cầu +, trụ hạt, trụ protein 
+B@ Bạch cầu +, hồng cầu +, trụ mỡ 
+C@ Hồng cầu +, trụ mỡ, trụ protein 
+D@ Trụ hạt 
+ 
+92.  Bệnh nhân nữ, 62 tuổi, nhập khoa cấp cứu vì sốt, ho và nhức đầu. Tiền căn ghi nhận bà bị Parkinson. Lúc nhập viện, 
+dấu hiệu sinh tồn là HA 140/75 mmHg, mạch 120 lần/phút, nhịp thở 18 lần/phút, nhiệt độ 39,2°C. Khám lâm sàng 
+chưa ghi nhận bất thường. Kết quả X quang ngực thẳng bình thường, WBC = 6200 G/L, CRP = 100 mg/L. Cận lâm 
+sàng nào là cần thiết tiếp theo trên bệnh nhân này để có định hướng điều trị? 
+A@ Cấy máu, Procalcitonin 
+B@ Cấy đàm Procalcitonin 
+C@ Creatinine-AST-ALT 
+D@ CRP lần 2 sau 24 giờ 
+ 
+93.  So với các chỉ dấu khác, PCT được lựa chọn trong tình trạng nhiễm khuẩn nặng vì sao? 
+A@ Sự sản xuất được hoạt hóa bởi độc tố của vi khuẩn 
+B@ Thời gian bán hủy dài 
+C@ Nồng độ tăng sớm hơn 
+D@ Kỹ thuật xét nghiệm đơn giản 
+ 
+94.  Xét nghiệm định lượng Procalcitonin/máu có vai trò gì? 
+A@ Thay thế công thức máu chẩn đoán phân biệt nhiễm siêu vi, nhiễm trùng hoặc viêm do tự miễn  
+B@ Tiên lượng nguy cơ tử vong cho bệnh nhân 
+C@ Dùng để theo dõi điều trị 
+ 
+95.  Người béo phì có nguy cơ cao mắc bệnh đái tháo đường do cơ chế nào? 
+A@ Nồng độ acid béo trong máu cao gây ức chế tổng hợp các GLUT 
+B@ Tích luỹ triacylglycerol trong tế bào đảo tuỵ, ức chế tổng hợp insulin 
+C@ Nồng độ acid béo trong máu cao thường xuyên gây ức chế con đường tín hiệu nội bào từ thụ thể insulin 
+D@ Giảm tương đối lượng insulin chế tiết khi so tương quan với trọng lượng cơ thể 
+ 
+
+ 
+ 
+96.  Xét nghiệm máu: pH ↓; pCO2 bình thường hoặc ↓; HCO3 ↓; AG (anion gap)↑; ure↑; Glucose ↑; β-hydrobutyric acid 
+↑. Xét nghiệm nước tiểu: ceton (+), microalbumin (+) là biểu hiện của bệnh nào? 
+A@ Nhiễm kiềm chuyển hóa 
+B@ Tình trạng nhiễm acid cetoacid 
+C@ Nhiễm acid hô hấp 
+D@ Suy tế bào gan 
+ 
+97.  Kết quả xét nghiệm nước tiểu: protein niệu (+), hồng cầu (+++), bạch cầu (++), hồng cầu biến dạng lẫn nguyên vẹn. 
+Nghĩ nhiều đến bệnh lý gì? 
+A@ Hội chứng thận hư 
+B@ Nhiễm trùng tiểu 
+C@ Viêm đài bể thận 
+D@ Viêm vi cầu thận cấp 
+ 
+98.  Đối với một bệnh nhân đái tháo đường đang điều trị ổn định, một chế độ ăn kiêng carbohydrate quá mức có thể dẫn 
+đến tình huống nào? 
+A@ Đường huyết vẫn ổn định 
+B@ Có những cơn hạ đường huyết 
+C@ Đường huyết tăng do tác động bù trừ của gan 
+D@ Có thể bị rối loạn điện giải/máu, nhất là K+ 
+ 
+99.   
+ 
+ 
+ 
+ 
+100.   
+ 
+ 
+ 
+ 
+ 
+ 
+ Hết  
